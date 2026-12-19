@@ -76,4 +76,4 @@ python3 clip2md.py stdin < page.html  # cross-platform: read HTML from stdin, pr
 
 ## License
 
-MIT—see [LICENSE](https://www.google.com/search?q=LICENSE).
+MIT—see [LICENSE](https://github.com/5i1vi3/clip2md/blob/main/LICENSE).
