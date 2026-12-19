@@ -50,6 +50,13 @@ Open **Automator** ➝ **New Document** ➝ **Quick Action** and create each as 
 
 > **[Note]** On stock macOS, "Paste and Match Style" is `Cmd + Option + Shift + V`, so `Cmd + Shift + V` is usually free. A few specific apps (eg. Chrome DevTools or VS Code) may still capture `Cmd + Shift + C` or `Cmd + Shift + V` locally—if so, remap that app's shortcut or pick another combo in System Settings.
 
+## Troubleshooting - Shortcut Clashes
+
+| App | Shortcut | Conflict | Fix |
+| --- | --- | --- | --- |
+| Safari | `Cmd + Shift + C` | inspect elements | Uncheck **Show features for developers** in **Safari** settings, or use other shortcuts |
+
+
 ## CLI Usage
 
 ```bash
